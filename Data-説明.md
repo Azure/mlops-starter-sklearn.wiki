@@ -135,3 +135,7 @@ if __name__ == "__main__":
     main()
 
 ```
+
+
+## 参考
+- https://github.com/ShuntaIto/ml-repository-azureml-cli-v2/blob/main/prepare.py
