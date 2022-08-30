@@ -1,9 +1,15 @@
 本リポジトリで用いているデータについての説明
 
+
 ## 元データ
 Azure OpenDataset で公開されている NYC タクシー & リムジン協会 - グリーン タクシー運行記録
 
-https://docs.microsoft.com/ja-jp/azure/open-datasets/dataset-taxi-green?tabs=azureml-opendatasets
+- データ説明
+  - https://docs.microsoft.com/ja-jp/azure/open-datasets/dataset-taxi-green?tabs=azureml-opendatasets
+
+## 保管場所
+以下の [スクリプト](#データ生成) で作成したものは、`data/raw` フォルダにファイル名 `nyx_taxi_dataset.csv` で格納。
+
 
 ## データ生成
 
