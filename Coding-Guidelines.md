@@ -1,4 +1,5 @@
 本コーディングガイドラインは MLOps のプロジェクトを進める上でベース
+# ML Lifecycle の中でのコーディングガイドラインを適用すべきところを示す。
 
 # Coding Guidelines
 
@@ -75,6 +76,11 @@ def test(test_set):
 
 
 ## Python and Docstrings Style
+Python と Docstings のコードスタイルについて
+
+### TODO
+- 具体例をドキュメントに直接書く
+
 We use the automatic style formatter [Black](https://github.com/ambv/black). See the installation guide for [VSCode](https://github.com/ambv/black#visual-studio-code) and [PyCharm](https://github.com/ambv/black#pycharm). Black supersets
 the well-known style guide [PEP 8](https://www.python.org/dev/peps/pep-0008/), defined by Guido van Rossum and collaborators. PEP 8 defines everything from naming conventions, indentation guidelines, block vs inline comments, how to use trailing commas and so on.
 
