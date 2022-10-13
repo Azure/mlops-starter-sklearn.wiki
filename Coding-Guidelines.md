@@ -1,3 +1,5 @@
+本コーディングガイドラインは MLOps のプロジェクトを進める上でベース
+
 # Coding Guidelines
 
 Here are some coding guidelines that we have adopted in this repo.
