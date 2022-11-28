@@ -1,5 +1,9 @@
 # Machine Learning Lifecycle
 ## Prototyping Loop
+- クライアント端末の準備、IDE/Editor のインストール
+- (Optional) cuda のインストール <-- OS レベルで必要なもの
+- Python ライブラリのインストール
+- pre-commit のインストール
 - 実験用 Notebook でのモデル探索
 
 ## Training Loop
